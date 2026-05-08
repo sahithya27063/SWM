@@ -1,0 +1,2 @@
+# SWM
+IOT/AI BASED SWM
